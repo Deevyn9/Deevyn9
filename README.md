@@ -20,7 +20,7 @@ A habit and activity tracker built around recurring check-ins, streaks, recovery
 
 **[Applymate](https://applymate.divineobeten.xyz)**
 
-A collection of selected frontend projects and experiments.
+A Job tracking app.
 
 ---
 
